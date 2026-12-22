@@ -1,0 +1,17 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"ios": "2.2091"
+	},
+	"id": "geode.custom-keybinds",
+	"name": "Custom Keybinds (iOS Port)",
+	"version": "v2.2.2-ios",
+	"developer": "Geode Team (iOS Community Patch)",
+	"description": "Enables external hardware keyboard gameplay support on iOS.",
+	"resources": {
+		"files": [
+			"about.md",
+			"changelog.md"
+		]
+	}
+}
