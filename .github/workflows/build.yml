@@ -15,7 +15,7 @@ jobs:
       matrix:
         include:
           - platform: ios
-            os: macos-latest
+            os: macos-15 
     steps:
       - uses: actions/checkout@v4
       - name: Setup Geode SDK
